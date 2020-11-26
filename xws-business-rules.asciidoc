@@ -1,0 +1,27 @@
+Welcome to the project wiki!
+
+# Flood Warning Service Business Rules
+
+## Sending and managing warnings
+
+*
+*
+*
+
+## Target Area Management
+
+*
+*
+*
+
+## Message Management
+
+*
+*
+*
+
+## Customer Management
+
+*
+*
+*
