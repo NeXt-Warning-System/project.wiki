@@ -18,10 +18,22 @@
 ## Target Area Management (where)
 * [Flood warning system: creating and maintaining Target Areas](https://docs.google.com/document/d/1Rrl3B-sy76ey9_H7_iu94HU_69FO1eDQ/edit#heading=h.gjdgxs)
      * **TA types including flood TAs, Operational TAs, Area of Interest (AOI) TAs** - need to explore
-     * **TA attributes** - need to explore
-     * **TA owners** - need to explore
+     * **TA attributes and metadata on TA** - need to explore
+     * **TA category** - need to explore
+     * **TA owners and public facing boundary** - need to explore
+     * **Allow public to register to the TA** (public can register) - need to explore
+     * **Include TA in EDW process** - need to explore
      * **TA states** - need to explore
+     * **TA IVR quickdial codes** - need to explore
      * **TA update schedule** - started to explore
+     * **Create TA groups** - need to explore
+     * **Creating TAs** - need to explore
+     * **Amending TAs** - need to explore
+     * **Removing TAs** - need to explore
+     * **Scheduling TAs to go live** - need to explore
+     * **Going live with a TA** - need to explore
+     * **Message history and TAs** - need to explore
+     * **TA reporting** - need to explore, might be best to review in reporting requirements
 * [Defining Flood Alert and Flood Warning Areas](https://docs.google.com/document/d/1h31DaLhD45VRnoGzNWxyOeXk3Hn1j_ei/edit#heading=h.gjdgxs)
 
 ## Message Management (what)
