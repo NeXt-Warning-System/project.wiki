@@ -13,6 +13,7 @@
      * **When messages need to be updated and message update schedule** - need to explore
      * **Message sending style guide** - need to explore
      * **Text to speech - Amazon Polly** - need to explore
+
 * List of current TAs in FWS
 
 ## Target Area Management (where)
@@ -34,6 +35,7 @@
      * **Going live with a TA** - need to explore
      * **Message history and TAs** - need to explore
      * **TA reporting** - need to explore, might be best to review in reporting requirements
+
 * [Defining Flood Alert and Flood Warning Areas](https://docs.google.com/document/d/1h31DaLhD45VRnoGzNWxyOeXk3Hn1j_ei/edit#heading=h.gjdgxs) - The purpose of this operational instruction is to ensure consistency across areas in the creation and application of Flood Alert and Flood Warning Areas.
      * **Flood Warning Service Limit** - need to explore
      * **Flood Alert Area** - need to explore
