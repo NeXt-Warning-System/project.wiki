@@ -40,8 +40,8 @@ So that we could build these feature
   11. Target Flood Warnings System/Complex Customer Needs
   
   # Progress
-  * [Week 0](/updates/week0.md) - w/c 16th Nov
-  * [week 1](/updates/week1.md) - w/c 23rd Nov
+  * [Week 0](/updates/week0.md) - beginning 16th November 2020
+  * [Week 1](/updates/week1.md) - beginning 23rd November 2020
   * [week 2](/updates/week2.md) - w/c 30th Nov
   * [Week 3](/updates/week3.md) - w/c 07th Dec
   * [week 4](/updates/week4.md) - w/c 14th Dec
