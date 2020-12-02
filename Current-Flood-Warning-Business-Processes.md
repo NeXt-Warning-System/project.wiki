@@ -44,6 +44,19 @@
      * **Groundwater Warnings** - need to explore
 
 ## Message Management (what)
+* [Flood warning system: message sets and variants](https://docs.google.com/document/d/1yFbzYP_jVdh3iPpgOkTRYQaLNoL7nrKi/edit#heading=h.gjdgxs) - This document provides users with information on how messages work in FWS.
+     * **Message variants** - need to explore
+     * **Message sets** - need to explore
+     * **Message ownership (national, area, TA specific)** - need to explore
+     * **Message states (inactive, active, deactivated)** - need to explore
+     * **Access to editing messages** - need to explore
+     * **Message types and optional messages** - need to explore
+     * **Message priority** - need to explore
+     * **Data fields (system, custom and hybrid)** - need to explore
+     * **Text to speech - Amazon Polly** - need to explore
+     * **Bulk update tool for amending messages** - need to explore
+     * **Links between TAs and messages** - need to explore
+
 
 ## Customer Management (who)
 
