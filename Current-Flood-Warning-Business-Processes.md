@@ -2,6 +2,7 @@
 
 ## Sending and managing warnings (what)
 * [Flood warning system: sending and managing warnings](https://docs.google.com/document/d/1K99TpeM55GE7V5lrw7JIMVwa76zZtH5-/edit#heading=h.gjdgxs)
+
      * **Issuing a flood warning** - have explored
      * **Issuing a group of target areas (TAs)** - need to explore
      * **Sending operational messages** - we are looking at the policy of which operational messages should be sent from XWS
@@ -18,6 +19,7 @@
 
 ## Target Area Management (where)
 * [Flood warning system: creating and maintaining Target Areas](https://docs.google.com/document/d/1Rrl3B-sy76ey9_H7_iu94HU_69FO1eDQ/edit#heading=h.gjdgxs) - This document describes how to create and maintain target areas (TAs) in FWS.
+
      * **TA types including flood TAs, Operational TAs, Area of Interest (AOI) TAs** - need to explore
      * **TA attributes and metadata on TA** - need to explore
      * **TA category** - need to explore
@@ -37,6 +39,7 @@
      * **TA reporting** - need to explore, might be best to review in reporting requirements
 
 * [Defining Flood Alert and Flood Warning Areas](https://docs.google.com/document/d/1h31DaLhD45VRnoGzNWxyOeXk3Hn1j_ei/edit#heading=h.gjdgxs) - The purpose of this operational instruction is to ensure consistency across areas in the creation and application of Flood Alert and Flood Warning Areas. **TASKS TAKEN OUTSIDE OF FWS.**
+
      * **Flood Warning Service Limit** - need to explore
      * **Flood Alert Area** - need to explore
      * **Flood Warning Area** - need to explore
@@ -45,6 +48,7 @@
 
 ## Message Management (what)
 * [Flood warning system: message sets and variants](https://docs.google.com/document/d/1yFbzYP_jVdh3iPpgOkTRYQaLNoL7nrKi/edit#heading=h.gjdgxs) - This document provides users with information on how messages work in FWS.
+
      * **Message variants** - need to explore
      * **Message sets** - need to explore
      * **Message ownership (national, area, TA specific)** - need to explore
