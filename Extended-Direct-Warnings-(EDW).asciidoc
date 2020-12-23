@@ -1,0 +1,1 @@
+**Extended Direct Warnings (EDW)** - separating EDW from our existing Flood Warning System (FWS), reviewing the service we currently provide and make improvements to meet our objectives
