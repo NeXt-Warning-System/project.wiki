@@ -1,0 +1,1 @@
+**Local Emergency Alerts (Cell Broadcast)** - implementing for our flood warning service, some Severe Flood Warnings will be sent to using cell broadcast technology so we can warn people on move
